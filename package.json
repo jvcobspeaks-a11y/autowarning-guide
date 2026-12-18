@@ -1,6 +1,6 @@
 {
   "name": "autowarning-guide",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -10,10 +10,5 @@
   },
   "dependencies": {
     "astro": "^5.7.0"
-  },
-  "allowScripts": {
-    "esbuild@0.27.7": true,
-    "esbuild@0.25.12": true,
-    "sharp@0.34.5": true
   }
 }

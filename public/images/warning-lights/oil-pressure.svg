@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+<title id="title">Oil Pressure Warning Light dashboard symbol</title><desc id="desc">Original illustrated automotive dashboard warning symbol for Oil Pressure Warning Light.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#451f2a"/><stop offset="1" stop-color="#101b2b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="5" y="5" width="110" height="110" rx="25" fill="url(#g)" stroke="#ff626b" stroke-opacity=".5"/>
+<g fill="none" stroke="#ff626b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M22 48h47l13 12v17H22z"/><path d="M32 48V37h24l8 11M43 37v-8h16"/><path d="M76 30c0 0-9 11-9 17a9 9 0 0 0 18 0c0-6-9-17-9-17z"/></g>
+</svg>

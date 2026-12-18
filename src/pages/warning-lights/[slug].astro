@@ -9,7 +9,7 @@ const relatedCodes=item.related.filter(x=>knownCodes.has(x));
 const otherRelatedCodes=item.related.filter(x=>!knownCodes.has(x));
 ---
 <MainLayout title={`${item.title}: Meaning, Causes & What to Do | AutoWarning Guide`} description={`${item.title}: understand what it means, possible causes, severity, and recommended next steps.`}>
-<main class="container"><section class="article-hero"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/warning-lights/">Warning Lights</a> / {item.title}</div><div class="symbol">⚠</div><div class="eyebrow">Dashboard warning light · {item.category}</div><h1 class="article-title">{item.title}</h1><p class="article-lead">{item.meaning}</p><p><span class={`severity ${item.severity}`}>{item.severity} priority</span></p></section>
+<main class="container"><section class="article-hero"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/warning-lights/">Warning Lights</a> / {item.title}</div><img class="warning-hero-icon" src={`/images/warning-lights/${item.slug}.svg`} alt={`${item.title} dashboard warning symbol`} width="116" height="116" fetchpriority="high" /><div class="eyebrow">Dashboard warning light · {item.category}</div><h1 class="article-title">{item.title}</h1><p class="article-lead">{item.meaning}</p><p><span class={`severity ${item.severity}`}>{item.severity} priority</span></p></section>
 <div class="article-layout"><div class="article-body">
 <div class="alert"><strong>What should you do?</strong><p style="margin:6px 0 0;color:#f2d7d7">{item.action}</p></div>
 <div class="content-card"><h2>What does this warning mean?</h2><p>{item.meaning}</p></div>

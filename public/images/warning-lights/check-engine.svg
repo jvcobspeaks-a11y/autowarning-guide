@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+<title id="title">Check Engine Light dashboard symbol</title><desc id="desc">Original illustrated automotive dashboard warning symbol for Check Engine Light.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#49351b"/><stop offset="1" stop-color="#101b2b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="5" y="5" width="110" height="110" rx="25" fill="url(#g)" stroke="#ffc04d" stroke-opacity=".5"/>
+<g fill="none" stroke="#ffc04d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M25 43h12l8-10h27l8 10h8v34H25z"/><path d="M37 43v-8m35 8v-8M35 57h12v10H35zm25-1h14v11H60z"/><path d="M83 53h9v14h-9M18 55h7m-7 10h7"/></g>
+</svg>

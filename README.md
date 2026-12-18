@@ -58,3 +58,13 @@ When adding or editing an entry, update the search index as well. Article pages 
 
 ## Important
 This is an educational starter reference, not a professional diagnostic service. A trouble code identifies a detected condition, not necessarily a failed component. Always follow the vehicle owner's manual and use qualified diagnosis for safety-critical issues.
+
+
+## Version 1.1.0 — Dashboard illustrations
+
+- Added 20 original SVG dashboard warning-light illustrations in `public/images/warning-lights/`.
+- Warning-light directory cards and individual detail pages now use the matching local SVG.
+- No external image service or runtime image dependency is required.
+- Illustrations include descriptive alt text and responsive sizing.
+
+To publish this update, replace the files in your existing GitHub repository with this project version and push the changes. Cloudflare Pages will rebuild automatically.

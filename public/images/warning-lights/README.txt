@@ -1,0 +1,1 @@
+AutoWarning Guide original dashboard warning-light SVG illustration library. One self-contained SVG per warning-light slug. These are simplified educational illustrations; dashboard designs vary by vehicle manufacturer and model year.

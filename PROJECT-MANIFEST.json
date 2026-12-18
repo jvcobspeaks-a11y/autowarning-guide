@@ -1,9 +1,10 @@
 {
   "project": "AutoWarning Guide",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "warning_light_entries": 20,
   "obd_code_entries": 20,
   "searchable_entries": 40,
   "framework": "Astro",
-  "hosting": "Cloudflare Pages"
+  "hosting": "Cloudflare Pages",
+  "release_notes": "Added 20 original locally hosted SVG dashboard warning-light illustrations for directory cards and detail pages."
 }
