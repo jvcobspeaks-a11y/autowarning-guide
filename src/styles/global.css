@@ -5,7 +5,7 @@
 @media(max-width:560px){.container{width:min(100% - 26px,1120px)}.nav{min-height:64px}.navlinks{gap:10px}.navlinks a:nth-child(3){display:none}.brand{font-size:1rem}.brandmark{width:34px;height:34px}.grid{grid-template-columns:1fr}.hero{padding:48px 0 32px}.section-head{align-items:start;flex-direction:column}.panel{padding:19px}.article-hero{padding-top:32px}.content-card{padding:18px}.footer-inner{flex-direction:column}}
 
 /* AutoWarning Guide 1.1 — original local dashboard warning illustrations */
-.warning-card-icon{display:block;width:76px;height:76px;object-fit:contain;margin:0 0 14px;border-radius:18px;filter:drop-shadow(0 5px 12px #0004)}
-.warning-hero-icon{display:block;width:116px;height:116px;object-fit:contain;margin:0 0 20px;border-radius:25px;filter:drop-shadow(0 8px 18px #0005)}
+.warning-card-icon{display:block;width:76px;height:76px;object-fit:contain;margin:0 0 14px;border-radius:0;filter:none}
+.warning-hero-icon{display:block;width:116px;height:116px;object-fit:contain;margin:0 0 20px;border-radius:0;filter:none}
 .card:hover .warning-card-icon{transform:translateY(-2px);transition:transform .2s ease}
 @media(max-width:560px){.warning-card-icon{width:68px;height:68px}.warning-hero-icon{width:100px;height:100px}}

@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
-<title id="title">Battery / Charging System Warning Light dashboard symbol</title><desc id="desc">Original illustrated automotive dashboard warning symbol for Battery / Charging System Warning Light.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#49351b"/><stop offset="1" stop-color="#101b2b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect x="5" y="5" width="110" height="110" rx="25" fill="url(#g)" stroke="#ffc04d" stroke-opacity=".5"/>
-<g fill="none" stroke="#ffc04d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><rect x="23" y="38" width="74" height="48" rx="7"/><path d="M38 38V30h12v8m20 0V30h12v8M39 61h18m-9-9v18m19-9h16"/><path d="m67 48-9 14h10l-5 13 17-20H69z"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Battery Charging dashboard indicator</title>
+<desc id="desc">Simplified generic dashboard indicator for Battery Charging. Exact symbol shape and color may vary by vehicle.</desc>
+<g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="39" width="88" height="50" rx="5"/><path d="M38 39V29h16v10m20 0V29h16v10M40 64h18m-9-9v18m23-9h18"/></g>
 </svg>

@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
-<title id="title">Seat Belt Reminder dashboard symbol</title><desc id="desc">Original illustrated automotive dashboard warning symbol for Seat Belt Reminder.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#451f2a"/><stop offset="1" stop-color="#101b2b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect x="5" y="5" width="110" height="110" rx="25" fill="url(#g)" stroke="#ff626b" stroke-opacity=".5"/>
-<g fill="none" stroke="#ff626b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><circle cx="39" cy="30" r="9"/><path d="M39 40v22l18 12 18-8 9 13"/><path d="M28 48l51 43M23 88l16-16m27-34 17-10"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Seatbelt dashboard indicator</title>
+<desc id="desc">Simplified generic dashboard indicator for Seatbelt. Exact symbol shape and color may vary by vehicle.</desc>
+<g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="44" cy="27" r="10"/><path d="M38 40l-9 28 22 13 13 22M53 43l21 18-12 18-16-12"/><path d="M31 68l41 31m-9-45 15-13"/></g>
 </svg>

@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
-<title id="title">Low Windshield Washer Fluid Warning dashboard symbol</title><desc id="desc">Original illustrated automotive dashboard warning symbol for Low Windshield Washer Fluid Warning.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183a50"/><stop offset="1" stop-color="#101b2b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect x="5" y="5" width="110" height="110" rx="25" fill="url(#g)" stroke="#55c7ff" stroke-opacity=".5"/>
-<g fill="none" stroke="#55c7ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M25 72h70l-8-24H33z"/><path d="M40 48c0-10 7-18 17-18m9 0c10 0 17 8 17 18"/><path d="M37 20l-7 8m29-14v11m29-5 7 8"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Washer Fluid dashboard indicator</title>
+<desc id="desc">Simplified generic dashboard indicator for Washer Fluid. Exact symbol shape and color may vary by vehicle.</desc>
+<g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M25 81l9-39h60l9 39M35 81h58M42 93h44"/><path d="M42 23l-5 9m26-16-5 10m31-3-5 9"/><path d="M28 30l-8-5m82 5 8-5"/></g>
 </svg>

@@ -1,1 +1,1 @@
-AutoWarning Guide original dashboard warning-light SVG illustration library. One self-contained SVG per warning-light slug. These are simplified educational illustrations; dashboard designs vary by vehicle manufacturer and model year.
+Generic dashboard indicator reference symbols. Each SVG is a simplified, flat glyph intended to resemble the common dashboard symbol, not a universal manufacturer-specific rendering. Exact icon shape, color, and behavior vary by vehicle make, model, year, and instrument cluster. Always verify against the owner manual.

@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
-<title id="title">Diesel Glow Plug Indicator dashboard symbol</title><desc id="desc">Original illustrated automotive dashboard warning symbol for Diesel Glow Plug Indicator.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#49351b"/><stop offset="1" stop-color="#101b2b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect x="5" y="5" width="110" height="110" rx="25" fill="url(#g)" stroke="#ffc04d" stroke-opacity=".5"/>
-<g fill="none" stroke="#ffc04d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M42 30h36v15l-8 8v24H50V53l-8-8z"/><path d="M50 77v12h20V77M60 18v12m-25 3-8-8m58 8 8-8"/><path d="M60 53v17"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Glow Plug dashboard indicator</title>
+<desc id="desc">Simplified generic dashboard indicator for Glow Plug. Exact symbol shape and color may vary by vehicle.</desc>
+<g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 64h10l8-13 9 26 9-26 9 26 9-26 9 13h11"/><path d="M24 43h80M24 85h80"/></g>
 </svg>

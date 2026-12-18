@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
-<title id="title">Master Warning Light dashboard symbol</title><desc id="desc">Original illustrated automotive dashboard warning symbol for Master Warning Light.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#49351b"/><stop offset="1" stop-color="#101b2b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect x="5" y="5" width="110" height="110" rx="25" fill="url(#g)" stroke="#ffc04d" stroke-opacity=".5"/>
-<g fill="none" stroke="#ffc04d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M60 19 102 91H18z"/><path d="M60 44v22m0 12v1"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Master Warning dashboard indicator</title>
+<desc id="desc">Simplified generic dashboard indicator for Master Warning. Exact symbol shape and color may vary by vehicle.</desc>
+<g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M64 19L113 103H15z"/><path d="M64 47v27m0 13v1"/></g>
 </svg>

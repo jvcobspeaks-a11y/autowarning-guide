@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
-<title id="title">Engine Temperature Warning Light dashboard symbol</title><desc id="desc">Original illustrated automotive dashboard warning symbol for Engine Temperature Warning Light.</desc>
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#451f2a"/><stop offset="1" stop-color="#101b2b"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-<rect x="5" y="5" width="110" height="110" rx="25" fill="url(#g)" stroke="#ff626b" stroke-opacity=".5"/>
-<g fill="none" stroke="#ff626b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"><path d="M48 29v40a15 15 0 1 0 18 0V29a9 9 0 0 0-18 0z"/><path d="M57 43v36"/><path d="M27 82c8-7 13-7 21 0s13 7 21 0 13-7 21 0"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Engine Temperature dashboard indicator</title>
+<desc id="desc">Simplified generic dashboard indicator for Engine Temperature. Exact symbol shape and color may vary by vehicle.</desc>
+<g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M45 24v53a17 17 0 1 0 25 15 17 17 0 0 0-5-15V24a10 10 0 0 0-20 0z"/><path d="M55 39v48"/><path d="M81 83c5-5 5-10 0-15m15 15c5-5 5-10 0-15"/></g>
 </svg>

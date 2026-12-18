@@ -68,3 +68,7 @@ This is an educational starter reference, not a professional diagnostic service.
 - Illustrations include descriptive alt text and responsive sizing.
 
 To publish this update, replace the files in your existing GitHub repository with this project version and push the changes. Cloudflare Pages will rebuild automatically.
+
+
+### Dashboard symbol illustrations
+The warning-light directory uses simple, generic dashboard-style SVG reference symbols (rather than decorative cards or stock photos). These are educational approximations: manufacturers may use different shapes, colors, and behaviors. Readers should verify the exact indicator in their vehicle owner manual.
