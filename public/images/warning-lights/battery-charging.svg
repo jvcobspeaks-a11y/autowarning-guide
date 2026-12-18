@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-<title id="title">Battery Charging dashboard indicator</title>
-<desc id="desc">Simplified generic dashboard indicator for Battery Charging. Exact symbol shape and color may vary by vehicle.</desc>
-<g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="39" width="88" height="50" rx="5"/><path d="M38 39V29h16v10m20 0V29h16v10M40 64h18m-9-9v18m23-9h18"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc"><title id="title">Battery Charging dashboard indicator</title><desc id="desc">Simplified generic dashboard symbol. Exact appearance and color vary by vehicle.</desc><g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="38" width="88" height="55" rx="5"/><path d="M38 38V27h16v11m20 0V27h16v11M31 65h20m-10-10v20m30-10h18"/></g></svg>

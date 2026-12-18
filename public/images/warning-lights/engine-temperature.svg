@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-<title id="title">Engine Temperature dashboard indicator</title>
-<desc id="desc">Simplified generic dashboard indicator for Engine Temperature. Exact symbol shape and color may vary by vehicle.</desc>
-<g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M45 24v53a17 17 0 1 0 25 15 17 17 0 0 0-5-15V24a10 10 0 0 0-20 0z"/><path d="M55 39v48"/><path d="M81 83c5-5 5-10 0-15m15 15c5-5 5-10 0-15"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc"><title id="title">Engine Temperature dashboard indicator</title><desc id="desc">Simplified generic dashboard symbol. Exact appearance and color vary by vehicle.</desc><g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M48 25a10 10 0 0 1 20 0v52a18 18 0 1 1-20 0z"/><path d="M58 43v43"/><path d="M20 94q9-9 18 0t18 0M78 94q9-9 18 0t18 0"/></g></svg>

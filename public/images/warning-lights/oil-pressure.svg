@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-<title id="title">Oil Pressure dashboard indicator</title>
-<desc id="desc">Simplified generic dashboard indicator for Oil Pressure. Exact symbol shape and color may vary by vehicle.</desc>
-<g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 57h48l11 12h22v13H68l-9-10H17z"/><path d="M28 57l9-14h26l9 14M39 43V34h18v9"/><path d="M88 31c-7 9-10 13-10 18a10 10 0 0 0 20 0c0-5-4-10-10-18z"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc"><title id="title">Oil Pressure dashboard indicator</title><desc id="desc">Simplified generic dashboard symbol. Exact appearance and color vary by vehicle.</desc><g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 55h48l13 12h24v15H69L57 72H17z"/><path d="M30 55l9-16h27l8 16M40 39V29h18v10"/><path d="M91 24c-7 10-12 15-12 22a12 12 0 0 0 24 0c0-7-5-12-12-22z"/></g></svg>

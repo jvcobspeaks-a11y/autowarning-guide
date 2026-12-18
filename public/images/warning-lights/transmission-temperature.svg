@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-<title id="title">Transmission Temperature dashboard indicator</title>
-<desc id="desc">Simplified generic dashboard indicator for Transmission Temperature. Exact symbol shape and color may vary by vehicle.</desc>
-<g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M64 20l10 8 13-2 4 13 12 7-5 13 5 13-12 7-4 13-13-2-10 8-10-8-13 2-4-13-12-7 5-13-5-13 12-7 4-13 13 2z"/><circle cx="64" cy="59" r="17"/><path d="M88 75v17a10 10 0 1 0 16 8 10 10 0 0 0-6-8V75a5 5 0 0 0-10 0z"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc"><title id="title">Transmission Temperature dashboard indicator</title><desc id="desc">Simplified generic dashboard symbol. Exact appearance and color vary by vehicle.</desc><g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M48 25a10 10 0 0 1 20 0v52a18 18 0 1 1-20 0z"/><path d="M58 43v43"/><path d="M82 43h26m-26 14h26m-26 14h26"/></g></svg>

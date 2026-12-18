@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-<title id="title">Brake System dashboard indicator</title>
-<desc id="desc">Simplified generic dashboard indicator for Brake System. Exact symbol shape and color may vary by vehicle.</desc>
-<g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M33 26a48 48 0 0 0 0 76M95 26a48 48 0 0 1 0 76"/><circle cx="64" cy="64" r="35"/><path d="M64 43v27m0 12v1"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc"><title id="title">Brake System dashboard indicator</title><desc id="desc">Simplified generic dashboard symbol. Exact appearance and color vary by vehicle.</desc><g fill="none" stroke="#E84B4B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M25 30C13 42 11 84 25 98M103 30c12 12 14 54 0 68"/><path d="M64 39v29m0 12v2"/></g></svg>

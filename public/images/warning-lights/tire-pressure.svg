@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-<title id="title">Tire Pressure dashboard indicator</title>
-<desc id="desc">Simplified generic dashboard indicator for Tire Pressure. Exact symbol shape and color may vary by vehicle.</desc>
-<g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M42 23C26 35 22 57 25 83c2 17 9 23 18 23h42c9 0 16-6 18-23 3-26-1-48-17-60"/><path d="M64 43v28m0 12v1"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc"><title id="title">Tire Pressure dashboard indicator</title><desc id="desc">Simplified generic dashboard symbol. Exact appearance and color vary by vehicle.</desc><g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M39 20C23 31 18 54 22 82c2 17 9 26 19 26h46c10 0 17-9 19-26 4-28-1-51-17-62"/><path d="M64 43v30m0 12v2"/></g></svg>

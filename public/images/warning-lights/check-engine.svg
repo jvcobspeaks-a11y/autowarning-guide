@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-<title id="title">Check Engine dashboard indicator</title>
-<desc id="desc">Simplified generic dashboard indicator for Check Engine. Exact symbol shape and color may vary by vehicle.</desc>
-<g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 46h12l9-12h31l9 12h10v39H24z"/><path d="M38 46V34m38 12V34M38 58h15v12H38zm25 0h15v12H63zM94 57h10v17H94M14 59h10m-10 12h10"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc"><title id="title">Check Engine dashboard indicator</title><desc id="desc">Simplified generic dashboard symbol. Exact appearance and color vary by vehicle.</desc><g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M24 48h12l8-12h34l8 12h12v38H24z"/><path d="M44 36V25h28v11M36 58h18v13H36zM65 58h18v13H65zM94 58h10v18H94M14 57h10m-10 14h10"/></g></svg>

@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-<title id="title">Power Steering dashboard indicator</title>
-<desc id="desc">Simplified generic dashboard indicator for Power Steering. Exact symbol shape and color may vary by vehicle.</desc>
-<g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="64" cy="64" r="39"/><circle cx="64" cy="64" r="9"/><path d="M27 53h27l10 11 10-11h27M64 73v29"/><path d="M94 20c-7 8-10 12-10 17a10 10 0 0 0 20 0c0-5-4-10-10-17z"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc"><title id="title">Power Steering dashboard indicator</title><desc id="desc">Simplified generic dashboard symbol. Exact appearance and color vary by vehicle.</desc><g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="64" cy="64" r="40"/><circle cx="64" cy="65" r="9"/><path d="M26 53h27l11 12 11-12h27M64 74v29"/><path d="M100 18l-8 12 8 8 8-8z"/></g></svg>

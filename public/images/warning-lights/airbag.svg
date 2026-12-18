@@ -1,5 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
-<title id="title">Airbag dashboard indicator</title>
-<desc id="desc">Simplified generic dashboard indicator for Airbag. Exact symbol shape and color may vary by vehicle.</desc>
-<g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="84" cy="31" r="10"/><path d="M48 103c2-20 7-31 19-39l12 9 12 30M42 101l7-29 20-13"/><path d="M25 30l12 9m-18 5 14 3m-8-21 5 13"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc"><title id="title">Airbag dashboard indicator</title><desc id="desc">Simplified generic dashboard symbol. Exact appearance and color vary by vehicle.</desc><g fill="none" stroke="#F5A623" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="42" cy="27" r="10"/><path d="M42 40l-8 23-7 30m15-53 18 17-8 20 20 20"/><path d="M61 50q15-15 29 0t0 28q-14 14-29 0"/><path d="M29 62l22 8"/></g></svg>
