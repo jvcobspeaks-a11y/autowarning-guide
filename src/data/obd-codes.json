@@ -1,0 +1,461 @@
+[
+  {
+    "code": "P0420",
+    "title": "Catalyst System Efficiency Below Threshold (Bank 1)",
+    "category": "Powertrain",
+    "severity": "moderate",
+    "meaning": "The engine computer has detected catalyst-system performance below its calibrated threshold on Bank 1.",
+    "symptoms": "Reduced fuel economy, failed emissions test, sometimes no noticeable symptoms; occasionally a sulfur smell or rattling.",
+    "causes": [
+      "Exhaust leak",
+      "oxygen-sensor issue",
+      "engine misfire or fuel-control problem",
+      "contaminated or worn catalytic converter."
+    ],
+    "diagnosis": "Inspect for exhaust leaks and related codes; review fuel trims and oxygen-sensor data; verify engine is running correctly before condemning the converter.",
+    "repairs": "Repair exhaust leaks, address engine-running faults, replace a confirmed failed sensor or catalytic converter as appropriate.",
+    "note": "Do not replace the catalytic converter based on this code alone. Diagnosis must establish why catalyst efficiency is low.",
+    "searchTerms": [
+      "p0420",
+      "catalyst system efficiency below threshold (bank 1)",
+      "catalyst system efficiency below threshold"
+    ]
+  },
+  {
+    "code": "P0430",
+    "title": "Catalyst System Efficiency Below Threshold (Bank 2)",
+    "category": "Powertrain",
+    "severity": "moderate",
+    "meaning": "The engine computer has detected catalyst-system performance below its calibrated threshold on Bank 2.",
+    "symptoms": "May have no obvious symptoms; possible reduced economy, emissions-test failure, or exhaust odor.",
+    "causes": [
+      "Exhaust leak",
+      "oxygen-sensor fault",
+      "misfire",
+      "fuel-control problem",
+      "degraded catalytic converter."
+    ],
+    "diagnosis": "Check bank identification for the specific engine; inspect exhaust, review related codes, fuel trims, and sensor behavior.",
+    "repairs": "Correct exhaust or engine faults; replace a confirmed failed component only after testing.",
+    "note": "Bank 2 does not exist on many inline engines. Vehicle configuration matters.",
+    "searchTerms": [
+      "p0430",
+      "catalyst system efficiency below threshold (bank 2)",
+      "catalyst system efficiency below threshold"
+    ]
+  },
+  {
+    "code": "P0300",
+    "title": "Random/Multiple Cylinder Misfire Detected",
+    "category": "Powertrain",
+    "severity": "high",
+    "meaning": "The engine computer has detected misfires occurring in multiple cylinders or in a pattern not isolated to one cylinder.",
+    "symptoms": "Rough idle, shaking, hesitation, reduced power, flashing check-engine light, fuel smell.",
+    "causes": [
+      "Worn spark plugs",
+      "ignition coils",
+      "fuel delivery issue",
+      "vacuum leak",
+      "injector problem",
+      "compression or timing issue."
+    ],
+    "diagnosis": "If the check-engine light flashes, stop driving when safe. Scan freeze-frame data, inspect ignition and intake, and perform appropriate fuel and compression tests.",
+    "repairs": "Repair the confirmed ignition, fuel, air, or mechanical cause; do not replace parts based only on the code.",
+    "note": "A flashing check-engine light with misfire can overheat and damage the catalytic converter.",
+    "searchTerms": [
+      "p0300",
+      "random/multiple cylinder misfire detected",
+      "random/multiple cylinder misfire detected"
+    ]
+  },
+  {
+    "code": "P0301",
+    "title": "Cylinder 1 Misfire Detected",
+    "category": "Powertrain",
+    "severity": "high",
+    "meaning": "The engine computer has detected a misfire associated with cylinder 1.",
+    "symptoms": "Rough running, vibration, hesitation, reduced power, possible flashing check-engine light.",
+    "causes": [
+      "Spark plug",
+      "ignition coil",
+      "injector",
+      "wiring",
+      "intake leak near cylinder",
+      "compression or valve issue."
+    ],
+    "diagnosis": "Check for companion codes; inspect plug and coil; use cylinder-specific tests and compression/leak-down testing if needed.",
+    "repairs": "Repair the verified ignition, injector, wiring, air-leak, or mechanical fault.",
+    "note": "Cylinder numbering differs by engine. Confirm cylinder 1 location in service information.",
+    "searchTerms": [
+      "p0301",
+      "cylinder 1 misfire detected",
+      "cylinder 1 misfire detected"
+    ]
+  },
+  {
+    "code": "P0302",
+    "title": "Cylinder 2 Misfire Detected",
+    "category": "Powertrain",
+    "severity": "high",
+    "meaning": "The engine computer has detected a misfire associated with cylinder 2.",
+    "symptoms": "Rough idle, vibration, hesitation, reduced power, possible flashing check-engine light.",
+    "causes": [
+      "Spark plug",
+      "ignition coil",
+      "injector",
+      "wiring",
+      "intake leak",
+      "compression or valve issue."
+    ],
+    "diagnosis": "Review companion codes and freeze-frame data; test ignition and fuel delivery; check compression if initial tests do not identify the cause.",
+    "repairs": "Repair the confirmed cause rather than automatically replacing the coil or plug.",
+    "note": "Cylinder numbering and access vary by engine.",
+    "searchTerms": [
+      "p0302",
+      "cylinder 2 misfire detected",
+      "cylinder 2 misfire detected"
+    ]
+  },
+  {
+    "code": "P0171",
+    "title": "System Too Lean (Bank 1)",
+    "category": "Powertrain",
+    "severity": "moderate",
+    "meaning": "The engine computer has detected a lean air-fuel condition on Bank 1, meaning measured or inferred air is excessive relative to fuel.",
+    "symptoms": "Rough idle, hesitation, hard starting, higher idle speed, reduced power, check-engine light.",
+    "causes": [
+      "Vacuum leak",
+      "intake duct leak",
+      "low fuel pressure",
+      "injector restriction",
+      "MAF sensor contamination or fault",
+      "exhaust leak ahead of sensor."
+    ],
+    "diagnosis": "Inspect intake hoses and vacuum lines; review fuel trims at idle and higher RPM; test fuel pressure and sensors as appropriate.",
+    "repairs": "Repair leaks, restore fuel delivery, or replace a component only after confirming the fault.",
+    "note": "A lean code does not automatically mean the oxygen sensor is bad.",
+    "searchTerms": [
+      "p0171",
+      "system too lean (bank 1)",
+      "system too lean"
+    ]
+  },
+  {
+    "code": "P0174",
+    "title": "System Too Lean (Bank 2)",
+    "category": "Powertrain",
+    "severity": "moderate",
+    "meaning": "The engine computer has detected a lean air-fuel condition on Bank 2.",
+    "symptoms": "Rough running, hesitation, reduced power, possible hard starting.",
+    "causes": [
+      "Vacuum or intake leak",
+      "fuel-pressure issue",
+      "MAF issue",
+      "injector restriction",
+      "exhaust leak."
+    ],
+    "diagnosis": "Check whether P0171 is also present; inspect shared intake and fuel systems, compare bank fuel trims, and test suspected components.",
+    "repairs": "Correct confirmed air leaks, fuel-delivery issues, or sensor faults.",
+    "note": "Bank 2 applies only to engines with two cylinder banks.",
+    "searchTerms": [
+      "p0174",
+      "system too lean (bank 2)",
+      "system too lean"
+    ]
+  },
+  {
+    "code": "P0442",
+    "title": "Evaporative Emission System Leak Detected (Small Leak)",
+    "category": "Powertrain",
+    "severity": "low",
+    "meaning": "The EVAP system has detected a small leak in the sealed fuel-vapor control system.",
+    "symptoms": "Often no drivability symptoms; check-engine light may be the only sign; fuel odor is possible.",
+    "causes": [
+      "Loose or damaged fuel cap where fitted",
+      "cracked vapor hose",
+      "purge or vent valve",
+      "leak at canister or seal."
+    ],
+    "diagnosis": "Check cap condition and fit if applicable; inspect EVAP hoses; use an approved smoke test and scan-tool controls when needed.",
+    "repairs": "Replace damaged seals, hoses, valves, or other confirmed leaking components.",
+    "note": "Some vehicles use capless fuel systems. Do not assume a fuel cap is the cause.",
+    "searchTerms": [
+      "p0442",
+      "evaporative emission system leak detected (small leak)",
+      "evaporative emission system leak detected"
+    ]
+  },
+  {
+    "code": "P0455",
+    "title": "Evaporative Emission System Leak Detected (Large Leak)",
+    "category": "Powertrain",
+    "severity": "low",
+    "meaning": "The EVAP monitor has detected a large leak or inability to seal the fuel-vapor system.",
+    "symptoms": "Usually no performance symptoms; possible fuel odor and check-engine light.",
+    "causes": [
+      "Missing or loose fuel cap where fitted",
+      "disconnected hose",
+      "damaged filler neck",
+      "vent or purge valve fault",
+      "cracked canister."
+    ],
+    "diagnosis": "Inspect the filler area and hoses; check EVAP valve operation; use a suitable smoke test to locate leaks.",
+    "repairs": "Repair the confirmed leak or valve fault and complete the required monitor drive cycle.",
+    "note": "A large EVAP leak is not necessarily a fuel leak from the liquid-fuel system, but fuel odor warrants prompt attention.",
+    "searchTerms": [
+      "p0455",
+      "evaporative emission system leak detected (large leak)",
+      "evaporative emission system leak detected"
+    ]
+  },
+  {
+    "code": "P0128",
+    "title": "Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)",
+    "category": "Powertrain",
+    "severity": "moderate",
+    "meaning": "The engine is taking longer than expected to reach or maintain its calibrated operating temperature.",
+    "symptoms": "Temperature gauge stays low, heater output may be weak, fuel economy may decrease, check-engine light.",
+    "causes": [
+      "Thermostat stuck open",
+      "coolant-temperature sensor or wiring fault",
+      "low coolant",
+      "cooling-system issue."
+    ],
+    "diagnosis": "Check coolant level only when cool; compare scan-tool temperature to ambient and gauge readings; verify warm-up behavior.",
+    "repairs": "Replace a confirmed faulty thermostat or sensor and correct any coolant-level or wiring issue.",
+    "note": "If the engine is overheating or coolant is leaking, treat that as a separate urgent condition.",
+    "searchTerms": [
+      "p0128",
+      "coolant thermostat (coolant temperature below thermostat regulating temperature)",
+      "coolant thermostat"
+    ]
+  },
+  {
+    "code": "P0401",
+    "title": "Exhaust Gas Recirculation (EGR) Flow Insufficient Detected",
+    "category": "Powertrain",
+    "severity": "moderate",
+    "meaning": "The engine computer has detected less EGR flow than expected under test conditions.",
+    "symptoms": "Rough idle, hesitation, pinging, increased emissions, sometimes no obvious symptoms.",
+    "causes": [
+      "Carbon-restricted EGR passages",
+      "faulty EGR valve",
+      "control solenoid",
+      "vacuum or wiring issue",
+      "differential-pressure sensor fault."
+    ],
+    "diagnosis": "Check related codes and service data; inspect EGR passages and valve operation; test control and feedback circuits.",
+    "repairs": "Clean restricted passages where serviceable or repair the verified valve, sensor, wiring, or control fault.",
+    "note": "EGR design varies. Follow vehicle-specific diagnostic procedures.",
+    "searchTerms": [
+      "p0401",
+      "exhaust gas recirculation (egr) flow insufficient detected",
+      "exhaust gas recirculation"
+    ]
+  },
+  {
+    "code": "P0101",
+    "title": "Mass or Volume Air Flow Circuit Range/Performance",
+    "category": "Powertrain",
+    "severity": "moderate",
+    "meaning": "The measured airflow signal is outside the expected range compared with other engine operating data.",
+    "symptoms": "Hesitation, rough idle, poor acceleration, stalling, reduced fuel economy.",
+    "causes": [
+      "Intake leak",
+      "dirty or faulty MAF sensor",
+      "blocked air filter",
+      "damaged wiring",
+      "incorrect sensor installation."
+    ],
+    "diagnosis": "Inspect air filter and intake ducting; check for unmetered-air leaks; review live airflow and fuel-trim data; test wiring.",
+    "repairs": "Repair intake leaks, correct installation, or service/replace a confirmed faulty component.",
+    "note": "Avoid replacing the MAF sensor before checking intake leaks and wiring.",
+    "searchTerms": [
+      "p0101",
+      "mass or volume air flow circuit range/performance",
+      "mass or volume air flow circuit range/performance"
+    ]
+  },
+  {
+    "code": "P0135",
+    "title": "Oxygen Sensor Heater Circuit Malfunction (Bank 1, Sensor 1)",
+    "category": "Powertrain",
+    "severity": "moderate",
+    "meaning": "The engine computer has detected an electrical fault in the heater circuit for the upstream oxygen sensor on Bank 1.",
+    "symptoms": "May cause longer emissions-monitor warm-up, increased emissions, or a check-engine light without noticeable driving symptoms.",
+    "causes": [
+      "Failed sensor heater",
+      "blown fuse",
+      "damaged wiring or connector",
+      "poor ground",
+      "control-circuit fault."
+    ],
+    "diagnosis": "Identify the correct sensor; inspect connector and wiring; check fuse and heater resistance or current using service specifications.",
+    "repairs": "Repair wiring, fuse, or control issue, or replace the sensor if its heater has failed testing.",
+    "note": "Bank and sensor location must be confirmed for the specific engine.",
+    "searchTerms": [
+      "p0135",
+      "oxygen sensor heater circuit malfunction (bank 1, sensor 1)",
+      "oxygen sensor heater circuit malfunction"
+    ]
+  },
+  {
+    "code": "P0500",
+    "title": "Vehicle Speed Sensor Malfunction",
+    "category": "Powertrain",
+    "severity": "moderate",
+    "meaning": "The control module has detected missing or implausible vehicle-speed information.",
+    "symptoms": "Inoperative speedometer, shifting issues, cruise-control problems, ABS or traction warnings.",
+    "causes": [
+      "Wheel or transmission speed sensor",
+      "damaged wiring",
+      "tone ring",
+      "connector corrosion",
+      "module or network issue."
+    ],
+    "diagnosis": "Scan all modules; compare wheel-speed and vehicle-speed data; inspect sensor circuits and tone rings.",
+    "repairs": "Repair the confirmed sensor, wiring, reluctor, or module issue.",
+    "note": "The source of vehicle-speed data differs by vehicle design.",
+    "searchTerms": [
+      "p0500",
+      "vehicle speed sensor malfunction",
+      "vehicle speed sensor malfunction"
+    ]
+  },
+  {
+    "code": "P0700",
+    "title": "Transmission Control System Malfunction (MIL Request)",
+    "category": "Powertrain",
+    "severity": "high",
+    "meaning": "The engine computer has received a request from the transmission control system to illuminate the malfunction indicator. P0700 alone does not identify the underlying transmission fault.",
+    "symptoms": "Possible harsh shifting, slipping, delayed engagement, limp mode, or no obvious symptoms.",
+    "causes": [
+      "Transmission-control fault",
+      "solenoid",
+      "sensor",
+      "wiring",
+      "fluid or internal mechanical issue."
+    ],
+    "diagnosis": "Scan the transmission control module with a capable tool and retrieve its specific codes; check fluid only using the manufacturer's procedure.",
+    "repairs": "Diagnose and repair the underlying transmission fault identified by module-specific testing.",
+    "note": "P0700 is often an information code. A basic engine-code reader may not show the actual transmission fault.",
+    "searchTerms": [
+      "p0700",
+      "transmission control system malfunction (mil request)",
+      "transmission control system malfunction"
+    ]
+  },
+  {
+    "code": "P0011",
+    "title": "A Camshaft Position Timing Over-Advanced or System Performance (Bank 1)",
+    "category": "Powertrain",
+    "severity": "high",
+    "meaning": "The engine computer has detected camshaft timing outside the expected range on Bank 1.",
+    "symptoms": "Rough idle, poor acceleration, rattling on startup, reduced fuel economy, hard starting.",
+    "causes": [
+      "Low or incorrect engine oil",
+      "oil-flow restriction",
+      "variable valve timing solenoid",
+      "timing-chain wear",
+      "cam or crank sensor issue."
+    ],
+    "diagnosis": "Check oil level and correct specification; review related timing codes and camshaft data; test VVT control and oil passages.",
+    "repairs": "Correct oil issues and repair confirmed VVT, sensor, or mechanical timing faults.",
+    "note": "Timing faults can lead to engine damage. Persistent rattling or poor running needs prompt diagnosis.",
+    "searchTerms": [
+      "p0011",
+      "a camshaft position timing over-advanced or system performance (bank 1)",
+      "a camshaft position timing over-advanced or system performance"
+    ]
+  },
+  {
+    "code": "P0113",
+    "title": "Intake Air Temperature Sensor 1 Circuit High Input",
+    "category": "Powertrain",
+    "severity": "low",
+    "meaning": "The engine computer sees an intake-air temperature signal voltage higher than expected, often interpreted as an extremely cold reading or open circuit.",
+    "symptoms": "Possible hard starting, poor economy, hesitation, check-engine light; sometimes no obvious symptoms.",
+    "causes": [
+      "Unplugged sensor",
+      "open or damaged wiring",
+      "poor connector contact",
+      "failed integrated MAF/IAT sensor."
+    ],
+    "diagnosis": "Compare scan-tool intake temperature with ambient temperature after a cold soak; inspect connector and test circuit to specifications.",
+    "repairs": "Repair wiring or connector, or replace the confirmed faulty sensor.",
+    "note": "On some vehicles the IAT sensor is integrated into the MAF assembly.",
+    "searchTerms": [
+      "p0113",
+      "intake air temperature sensor 1 circuit high input",
+      "intake air temperature sensor 1 circuit high input"
+    ]
+  },
+  {
+    "code": "P0201",
+    "title": "Injector Circuit/Open (Cylinder 1)",
+    "category": "Powertrain",
+    "severity": "high",
+    "meaning": "The engine computer has detected an electrical circuit problem involving the fuel injector for cylinder 1.",
+    "symptoms": "Misfire, rough running, reduced power, hard starting, possible fuel odor.",
+    "causes": [
+      "Injector coil fault",
+      "connector or wiring damage",
+      "fuse or driver circuit issue",
+      "rarely control-module fault."
+    ],
+    "diagnosis": "Inspect connector and harness; check power and control signals using approved procedures; test injector resistance to specification.",
+    "repairs": "Repair wiring or replace a confirmed faulty injector; investigate driver circuit if wiring and injector test correctly.",
+    "note": "Do not apply power directly to an injector without the correct procedure; driver circuits can be damaged.",
+    "searchTerms": [
+      "p0201",
+      "injector circuit/open (cylinder 1)",
+      "injector circuit/open"
+    ]
+  },
+  {
+    "code": "P0325",
+    "title": "Knock Sensor 1 Circuit Malfunction (Bank 1 or Single Sensor)",
+    "category": "Powertrain",
+    "severity": "moderate",
+    "meaning": "The engine computer has detected an electrical or signal fault in the knock-sensor circuit.",
+    "symptoms": "Often no obvious symptom; possible reduced power or performance if ignition timing is adjusted conservatively.",
+    "causes": [
+      "Failed knock sensor",
+      "damaged wiring",
+      "poor connector",
+      "incorrect installation or torque",
+      "harness issue."
+    ],
+    "diagnosis": "Inspect harness and connector; check sensor circuit and mounting using vehicle-specific service information; review companion codes.",
+    "repairs": "Repair wiring or install the correct sensor according to torque and routing specifications.",
+    "note": "Knock-sensor location and circuit design vary substantially by engine.",
+    "searchTerms": [
+      "p0325",
+      "knock sensor 1 circuit malfunction (bank 1 or single sensor)",
+      "knock sensor 1 circuit malfunction"
+    ]
+  },
+  {
+    "code": "P0351",
+    "title": "Ignition Coil A Primary/Secondary Circuit Malfunction",
+    "category": "Powertrain",
+    "severity": "high",
+    "meaning": "The engine computer has detected an electrical fault in the primary or secondary circuit for ignition coil A, commonly associated with cylinder 1 on many engines.",
+    "symptoms": "Misfire, rough idle, hesitation, reduced power, flashing check-engine light.",
+    "causes": [
+      "Failed coil",
+      "damaged wiring",
+      "poor connector",
+      "power-supply issue",
+      "control-module driver fault."
+    ],
+    "diagnosis": "Inspect coil connector and harness; check power and control signals; confirm cylinder mapping and test coil using service procedures.",
+    "repairs": "Repair wiring or replace a confirmed failed coil; verify the control circuit if the fault remains.",
+    "note": "Coil letter-to-cylinder mapping is manufacturer-specific. A flashing MIL with severe misfire requires stopping safely.",
+    "searchTerms": [
+      "p0351",
+      "ignition coil a primary/secondary circuit malfunction",
+      "ignition coil a primary/secondary circuit malfunction"
+    ]
+  }
+]

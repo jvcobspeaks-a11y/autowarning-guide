@@ -1,0 +1,18 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import codes from '../../data/obd-codes.json';
+export function getStaticPaths(){return codes.map(item=>({params:{code:item.code.toLowerCase()},props:{item}}));}
+const {item}=Astro.props;
+---
+<MainLayout title={`${item.code}: ${item.title} | AutoWarning Guide`} description={`${item.code} meaning, symptoms, possible causes, diagnostic steps, and repair considerations.`}>
+<main class="container"><section class="article-hero"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/obd-codes/">OBD-II Codes</a> / {item.code}</div><div class="code-symbol" style="font-size:2.5rem;margin-bottom:12px">{item.code}</div><div class="eyebrow">OBD-II diagnostic trouble code · {item.category}</div><h1 class="article-title">{item.title}</h1><p class="article-lead">{item.meaning}</p><p><span class={`severity ${item.severity}`}>{item.severity} priority</span></p></section>
+<div class="article-layout"><div class="article-body">
+<div class="alert"><strong>Important:</strong><p style="margin:6px 0 0;color:#f2d7d7">{item.note}</p></div>
+<div class="content-card"><h2>What does {item.code} mean?</h2><p>{item.meaning}</p></div>
+<div class="content-card"><h2>Common symptoms</h2><p>{item.symptoms}</p></div>
+<div class="content-card"><h2>Possible causes</h2><ul>{item.causes.map(x=><li>{x}</li>)}</ul></div>
+<div class="content-card"><h2>Diagnostic considerations</h2><p>{item.diagnosis}</p></div>
+<div class="content-card"><h2>Possible repairs</h2><p>{item.repairs}</p></div>
+<div class="content-card"><h2>Important vehicle-specific differences</h2><p>{item.note} Generic OBD-II definitions are a starting point. Manufacturer service information and module-specific scan data may be necessary for accurate diagnosis.</p></div>
+<p class="notice">A diagnostic trouble code identifies a detected condition, not necessarily a failed part. Do not replace components based only on a code description.</p>
+</div><aside class="sidebar"><div class="panel"><strong>Code reference</strong><a href="/obd-codes/">All OBD-II codes</a><a href="/warning-lights/check-engine/">Check engine light</a><a href="/about/">Editorial approach</a></div></aside></div></main></MainLayout>

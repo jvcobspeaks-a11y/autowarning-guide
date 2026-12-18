@@ -1,0 +1,493 @@
+[
+  {
+    "slug": "check-engine",
+    "title": "Check Engine Light",
+    "category": "Engine",
+    "severity": "high",
+    "meaning": "An illuminated check engine light means the engine or emissions control system has detected a fault. A flashing light can indicate an active misfire that may damage the catalytic converter.",
+    "action": "If the light is flashing, reduce load, pull over when safe, and arrange prompt diagnosis. If steady and the vehicle runs normally, check the fuel cap if applicable and schedule a scan soon. Stop if severe shaking, smoke, overheating, or loss of power occurs.",
+    "causes": [
+      "Faulty sensor",
+      "ignition misfire",
+      "fuel-system issue",
+      "emissions leak",
+      "catalytic converter problem."
+    ],
+    "related": [
+      "P0300",
+      "P0420",
+      "P0171"
+    ],
+    "note": "Do not assume the oxygen sensor or catalytic converter is faulty from the light alone. Read stored diagnostic codes and confirm the cause.",
+    "searchTerms": [
+      "check engine light",
+      "check engine",
+      "engine"
+    ]
+  },
+  {
+    "slug": "oil-pressure",
+    "title": "Oil Pressure Warning Light",
+    "category": "Oil and Fluids",
+    "severity": "critical",
+    "meaning": "The oil pressure warning indicates that engine lubrication pressure may be too low. This is different from a routine low oil level reminder.",
+    "action": "Safely stop as soon as possible and switch off the engine. Check the owner's manual and oil level only when safe. Do not continue driving with an active oil-pressure warning; arrange assistance if the warning remains.",
+    "causes": [
+      "Low oil level",
+      "oil leak",
+      "failing oil pump",
+      "clogged pickup",
+      "incorrect oil",
+      "worn engine bearings",
+      "faulty pressure sensor."
+    ],
+    "related": [
+      "P0520",
+      "P0521",
+      "P0522"
+    ],
+    "note": "Low oil pressure can cause severe engine damage very quickly. A normal dipstick level does not prove oil pressure is safe.",
+    "searchTerms": [
+      "oil pressure warning light",
+      "oil pressure",
+      "oil and fluids"
+    ]
+  },
+  {
+    "slug": "engine-temperature",
+    "title": "Engine Temperature Warning Light",
+    "category": "Engine and Cooling",
+    "severity": "critical",
+    "meaning": "This warning indicates that engine coolant temperature may be too high or the engine is overheating.",
+    "action": "Pull over safely and switch off the engine. Never remove a hot radiator or coolant reservoir cap. Allow the engine to cool and seek assistance if the warning persists or coolant is leaking.",
+    "causes": [
+      "Low coolant",
+      "cooling fan failure",
+      "thermostat fault",
+      "water pump problem",
+      "radiator blockage",
+      "coolant leak."
+    ],
+    "related": [
+      "P0128",
+      "P0217"
+    ],
+    "note": "Do not open a pressurized cooling system while hot. Follow the vehicle manual and get professional help if overheating continues.",
+    "searchTerms": [
+      "engine temperature warning light",
+      "engine temperature",
+      "engine and cooling"
+    ]
+  },
+  {
+    "slug": "battery-charging",
+    "title": "Battery / Charging System Warning Light",
+    "category": "Electrical",
+    "severity": "high",
+    "meaning": "The charging-system warning means the battery may not be receiving adequate charge while the engine runs.",
+    "action": "Turn off nonessential electrical accessories and head toward a safe place for inspection. The vehicle may stall when battery power is depleted. If steering or braking assistance changes, stop safely.",
+    "causes": [
+      "Alternator failure",
+      "loose or damaged belt",
+      "corroded battery connections",
+      "wiring fault",
+      "weak battery",
+      "charging-control issue."
+    ],
+    "related": [
+      "P0562",
+      "P0620"
+    ],
+    "note": "This light commonly indicates a charging-system problem rather than simply a battery that needs replacing.",
+    "searchTerms": [
+      "battery / charging system warning light",
+      "battery charging",
+      "electrical"
+    ]
+  },
+  {
+    "slug": "brake-system",
+    "title": "Brake System Warning Light",
+    "category": "Brakes",
+    "severity": "critical",
+    "meaning": "A red brake warning can indicate that the parking brake is engaged or that the braking system has a fault, including low brake fluid.",
+    "action": "Check whether the parking brake is fully released. If the warning stays on, the pedal feels abnormal, fluid is leaking, or braking performance changes, stop safely and do not continue driving. Arrange inspection or towing.",
+    "causes": [
+      "Parking brake engaged",
+      "low brake fluid",
+      "hydraulic leak",
+      "worn components",
+      "master-cylinder fault",
+      "sensor or wiring issue."
+    ],
+    "related": [
+      "May accompany ABS-related codes"
+    ],
+    "note": "Brake warnings can indicate reduced braking ability. Do not rely on the warning color alone; consult the owner's manual.",
+    "searchTerms": [
+      "brake system warning light",
+      "brake system",
+      "brakes"
+    ]
+  },
+  {
+    "slug": "abs",
+    "title": "ABS Warning Light",
+    "category": "Brakes",
+    "severity": "high",
+    "meaning": "The ABS warning indicates a fault in the anti-lock braking system. Conventional braking may remain available, but anti-lock assistance may not work.",
+    "action": "Drive cautiously only if normal braking feels completely normal and the owner's manual permits it. Increase following distance and have the system diagnosed promptly. Stop if the red brake warning also appears or braking changes.",
+    "causes": [
+      "Wheel-speed sensor",
+      "damaged tone ring",
+      "wiring",
+      "ABS module",
+      "low voltage",
+      "hydraulic control fault."
+    ],
+    "related": [
+      "C0035",
+      "C0040",
+      "C0110 (manufacturer-specific)"
+    ],
+    "note": "ABS codes and definitions vary by manufacturer. A scan tool capable of reading ABS modules may be required.",
+    "searchTerms": [
+      "abs warning light",
+      "abs",
+      "brakes"
+    ]
+  },
+  {
+    "slug": "tire-pressure",
+    "title": "Tire Pressure Monitoring System (TPMS) Light",
+    "category": "Tires",
+    "severity": "moderate",
+    "meaning": "The TPMS light indicates that one or more tires may be underinflated. A flashing-then-steady pattern can indicate a system fault on many vehicles.",
+    "action": "Check all tire pressures with a gauge when the tires are cold and inflate to the pressure on the driver's door-jamb label, not the tire sidewall maximum. Inspect for damage and follow the manual for reset procedures.",
+    "causes": [
+      "Low tire pressure",
+      "temperature change",
+      "puncture",
+      "sensor battery failure",
+      "TPMS relearn needed."
+    ],
+    "related": [
+      "Usually system-specific; not a universal OBD-II code"
+    ],
+    "note": "If a tire looks damaged or is losing pressure rapidly, do not drive on it. The TPMS light does not replace manual pressure checks.",
+    "searchTerms": [
+      "tire pressure monitoring system (tpms) light",
+      "tire pressure",
+      "tires"
+    ]
+  },
+  {
+    "slug": "airbag",
+    "title": "Airbag / SRS Warning Light",
+    "category": "Safety",
+    "severity": "high",
+    "meaning": "The Supplemental Restraint System warning indicates a possible fault in airbags, seat-belt pretensioners, or related sensors and wiring.",
+    "action": "Arrange diagnosis promptly. Occupants may not have full supplemental restraint protection in a crash. Do not probe airbag wiring or connectors yourself.",
+    "causes": [
+      "Seat occupancy sensor",
+      "clock spring",
+      "pretensioner fault",
+      "wiring under seats",
+      "low voltage",
+      "SRS module issue."
+    ],
+    "related": [
+      "B0001 and other manufacturer-specific B-codes"
+    ],
+    "note": "SRS systems contain pyrotechnic components. Follow manufacturer service procedures; do not attempt DIY electrical testing without training.",
+    "searchTerms": [
+      "airbag / srs warning light",
+      "airbag",
+      "safety"
+    ]
+  },
+  {
+    "slug": "traction-control",
+    "title": "Traction Control Warning Light",
+    "category": "Stability and Traction",
+    "severity": "moderate",
+    "meaning": "A flashing traction-control symbol commonly means the system is actively limiting wheelspin. A steady light may indicate the system is switched off or has a fault.",
+    "action": "If it flashes briefly on slippery roads, reduce throttle and drive smoothly. If it stays on unexpectedly, consult the manual and arrange diagnosis, especially if ABS or stability warnings also appear.",
+    "causes": [
+      "Slippery conditions",
+      "wheel-speed sensor fault",
+      "steering-angle sensor",
+      "ABS fault",
+      "system switched off."
+    ],
+    "related": [
+      "Often shares ABS wheel-speed or chassis faults"
+    ],
+    "note": "A flashing indicator during wheelspin can be normal operation, not a defect.",
+    "searchTerms": [
+      "traction control warning light",
+      "traction control",
+      "stability and traction"
+    ]
+  },
+  {
+    "slug": "stability-control",
+    "title": "Electronic Stability Control (ESC) Warning Light",
+    "category": "Stability and Traction",
+    "severity": "moderate",
+    "meaning": "The ESC indicator may flash when stability control is intervening. A steady warning can mean the system is disabled or has detected a fault.",
+    "action": "If flashing, ease off the accelerator and steer smoothly. If continuously illuminated, check whether the system was manually switched off and consult the manual. Arrange diagnosis if it remains on.",
+    "causes": [
+      "Wheel-speed sensor",
+      "steering-angle sensor",
+      "yaw sensor",
+      "ABS fault",
+      "low voltage",
+      "system disabled."
+    ],
+    "related": [
+      "Manufacturer-specific chassis and ABS codes"
+    ],
+    "note": "ESC naming and icon behavior differ by manufacturer. Avoid abrupt maneuvers if stability assistance is unavailable.",
+    "searchTerms": [
+      "electronic stability control (esc) warning light",
+      "stability control",
+      "stability and traction"
+    ]
+  },
+  {
+    "slug": "power-steering",
+    "title": "Power Steering Warning Light",
+    "category": "Steering",
+    "severity": "high",
+    "meaning": "This warning indicates a possible fault in electric or hydraulic power steering. Steering effort may increase significantly.",
+    "action": "Slow down and stop safely if steering becomes unusually heavy, inconsistent, or difficult to control. Do not continue if you cannot steer safely. Have the system inspected.",
+    "causes": [
+      "Electric power steering motor or module",
+      "low voltage",
+      "wiring",
+      "belt or fluid issue on hydraulic systems",
+      "steering sensor fault."
+    ],
+    "related": [
+      "C-series or manufacturer-specific steering codes"
+    ],
+    "note": "Some vehicles use electric steering and have no power-steering fluid reservoir. Check the vehicle-specific manual.",
+    "searchTerms": [
+      "power steering warning light",
+      "power steering",
+      "steering"
+    ]
+  },
+  {
+    "slug": "seatbelt",
+    "title": "Seat Belt Reminder",
+    "category": "Safety",
+    "severity": "moderate",
+    "meaning": "The seat-belt reminder indicates that a seat belt may be unfastened or the occupant detection system senses an unbelted passenger.",
+    "action": "Fasten all occupied seating positions and check that bags or objects are not triggering a passenger-seat sensor. If the reminder persists with belts fastened, arrange inspection.",
+    "causes": [
+      "Unfastened belt",
+      "obstructed buckle",
+      "faulty buckle switch",
+      "occupant sensor issue."
+    ],
+    "related": [
+      "Usually body-system or manufacturer-specific faults"
+    ],
+    "note": "Always wear seat belts regardless of indicator behavior.",
+    "searchTerms": [
+      "seat belt reminder",
+      "seatbelt",
+      "safety"
+    ]
+  },
+  {
+    "slug": "low-fuel",
+    "title": "Low Fuel Warning Light",
+    "category": "Fuel and Range",
+    "severity": "low",
+    "meaning": "The low-fuel warning indicates that the fuel level has reached the vehicle's reserve threshold.",
+    "action": "Refuel as soon as practical. Do not rely on a fixed remaining distance because reserve capacity and fuel consumption vary with vehicle, load, terrain, and driving conditions.",
+    "causes": [
+      "Low fuel level; inaccurate reading may result from sender or instrument-cluster fault."
+    ],
+    "related": [
+      "Usually no universal OBD-II code"
+    ],
+    "note": "The warning threshold and estimated range vary by vehicle. Avoid routinely running the tank nearly empty.",
+    "searchTerms": [
+      "low fuel warning light",
+      "low fuel",
+      "fuel and range"
+    ]
+  },
+  {
+    "slug": "coolant-level",
+    "title": "Low Coolant Level Warning",
+    "category": "Engine and Cooling",
+    "severity": "high",
+    "meaning": "This warning indicates that coolant in the reservoir may be below the specified level. It may occur before the engine overheats.",
+    "action": "Park safely and let the engine cool before checking the level. Never open a hot pressurized cooling system. If coolant is low, leaking, or the temperature rises, do not continue driving until the cause is addressed.",
+    "causes": [
+      "Coolant leak",
+      "radiator or hose issue",
+      "water pump leak",
+      "reservoir or cap fault",
+      "level sensor fault."
+    ],
+    "related": [
+      "P0128 or other cooling-system codes may be present",
+      "but not always"
+    ],
+    "note": "Only top up with the specified coolant when the system is cool. Repeated coolant loss requires diagnosis.",
+    "searchTerms": [
+      "low coolant level warning",
+      "coolant level",
+      "engine and cooling"
+    ]
+  },
+  {
+    "slug": "transmission-temperature",
+    "title": "Transmission Temperature Warning",
+    "category": "Transmission",
+    "severity": "high",
+    "meaning": "This warning indicates that transmission fluid temperature may be above the safe operating range.",
+    "action": "Follow the owner's manual. Often this means stopping safely and allowing the transmission to cool. Avoid towing or heavy loads until the cause is identified. Stop if the vehicle slips or loses drive.",
+    "causes": [
+      "Low or degraded fluid",
+      "heavy load",
+      "towing",
+      "cooling-system fault",
+      "restricted cooler",
+      "internal transmission problem."
+    ],
+    "related": [
+      "P0710",
+      "P0711",
+      "P0218 (vehicle-dependent)"
+    ],
+    "note": "Transmission procedures and fluid checks vary widely. Do not add fluid without confirming the correct specification and method.",
+    "searchTerms": [
+      "transmission temperature warning",
+      "transmission temperature",
+      "transmission"
+    ]
+  },
+  {
+    "slug": "glow-plug",
+    "title": "Diesel Glow Plug Indicator",
+    "category": "Diesel Engine",
+    "severity": "moderate",
+    "meaning": "On many diesel vehicles, the glow-plug symbol illuminates during preheating and should go out before starting. Flashing or persistent illumination while driving may indicate a fault.",
+    "action": "If it illuminates briefly before starting, follow the normal start procedure. If it flashes or remains on while driving, consult the manual and arrange a diagnostic scan.",
+    "causes": [
+      "Glow-plug circuit",
+      "relay or control module",
+      "wiring",
+      "engine-management fault."
+    ],
+    "related": [
+      "P0380 and related manufacturer-specific codes"
+    ],
+    "note": "Indicator behavior differs by diesel engine. A flashing glow-plug light can represent a broader engine-management fault.",
+    "searchTerms": [
+      "diesel glow plug indicator",
+      "glow plug",
+      "diesel engine"
+    ]
+  },
+  {
+    "slug": "dpf",
+    "title": "Diesel Particulate Filter (DPF) Warning",
+    "category": "Diesel Engine",
+    "severity": "moderate",
+    "meaning": "The DPF warning indicates that soot loading or the particulate-filter system may require attention. Some vehicles request a regeneration drive; others require service.",
+    "action": "Follow the exact vehicle manual instructions. Do not attempt a regeneration if a red warning, overheating, abnormal smoke, or other serious fault is present. Seek service if the warning persists.",
+    "causes": [
+      "Short-trip use",
+      "interrupted regeneration",
+      "soot accumulation",
+      "differential-pressure sensor",
+      "exhaust-temperature sensor",
+      "DPF fault."
+    ],
+    "related": [
+      "P2002",
+      "P2463",
+      "P2458 (vehicle-dependent)"
+    ],
+    "note": "Regeneration instructions are vehicle-specific. Never perform a forced regeneration without appropriate training and safe conditions.",
+    "searchTerms": [
+      "diesel particulate filter (dpf) warning",
+      "dpf",
+      "diesel engine"
+    ]
+  },
+  {
+    "slug": "master-warning",
+    "title": "Master Warning Light",
+    "category": "General",
+    "severity": "high",
+    "meaning": "A master warning indicator signals that the vehicle has detected a condition requiring driver attention. It may accompany a text message or another warning symbol.",
+    "action": "Read the instrument-cluster message and consult the owner's manual. If it appears with a red stop warning, abnormal temperature, oil pressure, brake issue, or changed vehicle behavior, stop safely.",
+    "causes": [
+      "Any monitored system; the accompanying message identifies the relevant system."
+    ],
+    "related": [
+      "Depends on the underlying fault"
+    ],
+    "note": "The master warning icon alone does not identify the fault. Use the accompanying display message and vehicle-specific manual.",
+    "searchTerms": [
+      "master warning light",
+      "master warning",
+      "general"
+    ]
+  },
+  {
+    "slug": "parking-brake",
+    "title": "Parking Brake Indicator",
+    "category": "Brakes",
+    "severity": "low",
+    "meaning": "This indicator commonly means the parking brake is applied. On some vehicles it may also illuminate for a brake-system fault.",
+    "action": "Fully release the parking brake before driving. If the indicator remains on, check the manual and brake-fluid warning information. Stop if braking performance is abnormal.",
+    "causes": [
+      "Parking brake engaged",
+      "switch fault",
+      "low brake fluid",
+      "electronic parking-brake fault."
+    ],
+    "related": [
+      "Manufacturer-specific brake-system codes"
+    ],
+    "note": "A red brake indicator that stays on after releasing the parking brake should not be ignored.",
+    "searchTerms": [
+      "parking brake indicator",
+      "parking brake",
+      "brakes"
+    ]
+  },
+  {
+    "slug": "washer-fluid",
+    "title": "Low Windshield Washer Fluid Warning",
+    "category": "Fluids and Visibility",
+    "severity": "low",
+    "meaning": "The washer-fluid warning indicates that the reservoir level is low or the level sensor has detected a low-fluid condition.",
+    "action": "Refill with suitable washer fluid, following the owner's manual and local climate needs. If the warning remains, the sensor or wiring may need inspection.",
+    "causes": [
+      "Low washer fluid",
+      "leaking reservoir",
+      "failed level sensor",
+      "wiring fault."
+    ],
+    "related": [
+      "Typically no universal OBD-II code"
+    ],
+    "note": "Maintain clear windshield visibility. Do not substitute engine coolant or other automotive fluids.",
+    "searchTerms": [
+      "low windshield washer fluid warning",
+      "washer fluid",
+      "fluids and visibility"
+    ]
+  }
+]

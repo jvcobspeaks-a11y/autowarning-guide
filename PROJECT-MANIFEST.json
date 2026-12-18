@@ -1,0 +1,9 @@
+{
+  "project": "AutoWarning Guide",
+  "version": "1.0.0",
+  "warning_light_entries": 20,
+  "obd_code_entries": 20,
+  "searchable_entries": 40,
+  "framework": "Astro",
+  "hosting": "Cloudflare Pages"
+}

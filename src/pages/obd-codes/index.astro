@@ -1,0 +1,6 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import codes from '../../data/obd-codes.json';
+---
+<MainLayout title="OBD-II Diagnostic Trouble Code Lookup | AutoWarning Guide" description="Look up generic OBD-II diagnostic trouble codes and learn their meanings, symptoms, causes, and diagnostic considerations.">
+<main class="container"><section class="article-hero"><div class="breadcrumbs"><a href="/">Home</a> / OBD-II Codes</div><div class="eyebrow">Diagnostic reference</div><h1 class="article-title">OBD-II Diagnostic Codes</h1><p class="article-lead">Look up a trouble code and understand what the engine or vehicle control module has detected.</p></section><div class="grid">{codes.map(x=><a class="card" href={`/obd-codes/${x.code.toLowerCase()}/`}><div class="code-symbol">{x.code}</div><h3>{x.title}</h3><p>{x.meaning.slice(0,115)}…</p><div style="margin-top:12px"><span class={`severity ${x.severity}`}>{x.severity} priority</span></div></a>)}</div></main></MainLayout>

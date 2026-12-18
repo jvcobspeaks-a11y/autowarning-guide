@@ -1,0 +1,659 @@
+[
+  {
+    "title": "Check Engine Light",
+    "description": "An illuminated check engine light means the engine or emissions control system has detected a fault. A flashing light can indicate an active misfire that may damage the catalytic converter.",
+    "category": "Warning Light",
+    "url": "/warning-lights/check-engine/",
+    "terms": [
+      "check engine light",
+      "check engine",
+      "engine",
+      "Faulty sensor",
+      "ignition misfire",
+      "fuel-system issue",
+      "emissions leak",
+      "catalytic converter problem."
+    ]
+  },
+  {
+    "title": "Oil Pressure Warning Light",
+    "description": "The oil pressure warning indicates that engine lubrication pressure may be too low. This is different from a routine low oil level reminder.",
+    "category": "Warning Light",
+    "url": "/warning-lights/oil-pressure/",
+    "terms": [
+      "oil pressure warning light",
+      "oil pressure",
+      "oil and fluids",
+      "Low oil level",
+      "oil leak",
+      "failing oil pump",
+      "clogged pickup",
+      "incorrect oil",
+      "worn engine bearings",
+      "faulty pressure sensor."
+    ]
+  },
+  {
+    "title": "Engine Temperature Warning Light",
+    "description": "This warning indicates that engine coolant temperature may be too high or the engine is overheating.",
+    "category": "Warning Light",
+    "url": "/warning-lights/engine-temperature/",
+    "terms": [
+      "engine temperature warning light",
+      "engine temperature",
+      "engine and cooling",
+      "Low coolant",
+      "cooling fan failure",
+      "thermostat fault",
+      "water pump problem",
+      "radiator blockage",
+      "coolant leak."
+    ]
+  },
+  {
+    "title": "Battery / Charging System Warning Light",
+    "description": "The charging-system warning means the battery may not be receiving adequate charge while the engine runs.",
+    "category": "Warning Light",
+    "url": "/warning-lights/battery-charging/",
+    "terms": [
+      "battery / charging system warning light",
+      "battery charging",
+      "electrical",
+      "Alternator failure",
+      "loose or damaged belt",
+      "corroded battery connections",
+      "wiring fault",
+      "weak battery",
+      "charging-control issue."
+    ]
+  },
+  {
+    "title": "Brake System Warning Light",
+    "description": "A red brake warning can indicate that the parking brake is engaged or that the braking system has a fault, including low brake fluid.",
+    "category": "Warning Light",
+    "url": "/warning-lights/brake-system/",
+    "terms": [
+      "brake system warning light",
+      "brake system",
+      "brakes",
+      "Parking brake engaged",
+      "low brake fluid",
+      "hydraulic leak",
+      "worn components",
+      "master-cylinder fault",
+      "sensor or wiring issue."
+    ]
+  },
+  {
+    "title": "ABS Warning Light",
+    "description": "The ABS warning indicates a fault in the anti-lock braking system. Conventional braking may remain available, but anti-lock assistance may not work.",
+    "category": "Warning Light",
+    "url": "/warning-lights/abs/",
+    "terms": [
+      "abs warning light",
+      "abs",
+      "brakes",
+      "Wheel-speed sensor",
+      "damaged tone ring",
+      "wiring",
+      "ABS module",
+      "low voltage",
+      "hydraulic control fault."
+    ]
+  },
+  {
+    "title": "Tire Pressure Monitoring System (TPMS) Light",
+    "description": "The TPMS light indicates that one or more tires may be underinflated. A flashing-then-steady pattern can indicate a system fault on many vehicles.",
+    "category": "Warning Light",
+    "url": "/warning-lights/tire-pressure/",
+    "terms": [
+      "tire pressure monitoring system (tpms) light",
+      "tire pressure",
+      "tires",
+      "Low tire pressure",
+      "temperature change",
+      "puncture",
+      "sensor battery failure",
+      "TPMS relearn needed."
+    ]
+  },
+  {
+    "title": "Airbag / SRS Warning Light",
+    "description": "The Supplemental Restraint System warning indicates a possible fault in airbags, seat-belt pretensioners, or related sensors and wiring.",
+    "category": "Warning Light",
+    "url": "/warning-lights/airbag/",
+    "terms": [
+      "airbag / srs warning light",
+      "airbag",
+      "safety",
+      "Seat occupancy sensor",
+      "clock spring",
+      "pretensioner fault",
+      "wiring under seats",
+      "low voltage",
+      "SRS module issue."
+    ]
+  },
+  {
+    "title": "Traction Control Warning Light",
+    "description": "A flashing traction-control symbol commonly means the system is actively limiting wheelspin. A steady light may indicate the system is switched off or has a fault.",
+    "category": "Warning Light",
+    "url": "/warning-lights/traction-control/",
+    "terms": [
+      "traction control warning light",
+      "traction control",
+      "stability and traction",
+      "Slippery conditions",
+      "wheel-speed sensor fault",
+      "steering-angle sensor",
+      "ABS fault",
+      "system switched off."
+    ]
+  },
+  {
+    "title": "Electronic Stability Control (ESC) Warning Light",
+    "description": "The ESC indicator may flash when stability control is intervening. A steady warning can mean the system is disabled or has detected a fault.",
+    "category": "Warning Light",
+    "url": "/warning-lights/stability-control/",
+    "terms": [
+      "electronic stability control (esc) warning light",
+      "stability control",
+      "stability and traction",
+      "Wheel-speed sensor",
+      "steering-angle sensor",
+      "yaw sensor",
+      "ABS fault",
+      "low voltage",
+      "system disabled."
+    ]
+  },
+  {
+    "title": "Power Steering Warning Light",
+    "description": "This warning indicates a possible fault in electric or hydraulic power steering. Steering effort may increase significantly.",
+    "category": "Warning Light",
+    "url": "/warning-lights/power-steering/",
+    "terms": [
+      "power steering warning light",
+      "power steering",
+      "steering",
+      "Electric power steering motor or module",
+      "low voltage",
+      "wiring",
+      "belt or fluid issue on hydraulic systems",
+      "steering sensor fault."
+    ]
+  },
+  {
+    "title": "Seat Belt Reminder",
+    "description": "The seat-belt reminder indicates that a seat belt may be unfastened or the occupant detection system senses an unbelted passenger.",
+    "category": "Warning Light",
+    "url": "/warning-lights/seatbelt/",
+    "terms": [
+      "seat belt reminder",
+      "seatbelt",
+      "safety",
+      "Unfastened belt",
+      "obstructed buckle",
+      "faulty buckle switch",
+      "occupant sensor issue."
+    ]
+  },
+  {
+    "title": "Low Fuel Warning Light",
+    "description": "The low-fuel warning indicates that the fuel level has reached the vehicle's reserve threshold.",
+    "category": "Warning Light",
+    "url": "/warning-lights/low-fuel/",
+    "terms": [
+      "low fuel warning light",
+      "low fuel",
+      "fuel and range",
+      "Low fuel level; inaccurate reading may result from sender or instrument-cluster fault."
+    ]
+  },
+  {
+    "title": "Low Coolant Level Warning",
+    "description": "This warning indicates that coolant in the reservoir may be below the specified level. It may occur before the engine overheats.",
+    "category": "Warning Light",
+    "url": "/warning-lights/coolant-level/",
+    "terms": [
+      "low coolant level warning",
+      "coolant level",
+      "engine and cooling",
+      "Coolant leak",
+      "radiator or hose issue",
+      "water pump leak",
+      "reservoir or cap fault",
+      "level sensor fault."
+    ]
+  },
+  {
+    "title": "Transmission Temperature Warning",
+    "description": "This warning indicates that transmission fluid temperature may be above the safe operating range.",
+    "category": "Warning Light",
+    "url": "/warning-lights/transmission-temperature/",
+    "terms": [
+      "transmission temperature warning",
+      "transmission temperature",
+      "transmission",
+      "Low or degraded fluid",
+      "heavy load",
+      "towing",
+      "cooling-system fault",
+      "restricted cooler",
+      "internal transmission problem."
+    ]
+  },
+  {
+    "title": "Diesel Glow Plug Indicator",
+    "description": "On many diesel vehicles, the glow-plug symbol illuminates during preheating and should go out before starting. Flashing or persistent illumination while driving may indicate a fault.",
+    "category": "Warning Light",
+    "url": "/warning-lights/glow-plug/",
+    "terms": [
+      "diesel glow plug indicator",
+      "glow plug",
+      "diesel engine",
+      "Glow-plug circuit",
+      "relay or control module",
+      "wiring",
+      "engine-management fault."
+    ]
+  },
+  {
+    "title": "Diesel Particulate Filter (DPF) Warning",
+    "description": "The DPF warning indicates that soot loading or the particulate-filter system may require attention. Some vehicles request a regeneration drive; others require service.",
+    "category": "Warning Light",
+    "url": "/warning-lights/dpf/",
+    "terms": [
+      "diesel particulate filter (dpf) warning",
+      "dpf",
+      "diesel engine",
+      "Short-trip use",
+      "interrupted regeneration",
+      "soot accumulation",
+      "differential-pressure sensor",
+      "exhaust-temperature sensor",
+      "DPF fault."
+    ]
+  },
+  {
+    "title": "Master Warning Light",
+    "description": "A master warning indicator signals that the vehicle has detected a condition requiring driver attention. It may accompany a text message or another warning symbol.",
+    "category": "Warning Light",
+    "url": "/warning-lights/master-warning/",
+    "terms": [
+      "master warning light",
+      "master warning",
+      "general",
+      "Any monitored system; the accompanying message identifies the relevant system."
+    ]
+  },
+  {
+    "title": "Parking Brake Indicator",
+    "description": "This indicator commonly means the parking brake is applied. On some vehicles it may also illuminate for a brake-system fault.",
+    "category": "Warning Light",
+    "url": "/warning-lights/parking-brake/",
+    "terms": [
+      "parking brake indicator",
+      "parking brake",
+      "brakes",
+      "Parking brake engaged",
+      "switch fault",
+      "low brake fluid",
+      "electronic parking-brake fault."
+    ]
+  },
+  {
+    "title": "Low Windshield Washer Fluid Warning",
+    "description": "The washer-fluid warning indicates that the reservoir level is low or the level sensor has detected a low-fluid condition.",
+    "category": "Warning Light",
+    "url": "/warning-lights/washer-fluid/",
+    "terms": [
+      "low windshield washer fluid warning",
+      "washer fluid",
+      "fluids and visibility",
+      "Low washer fluid",
+      "leaking reservoir",
+      "failed level sensor",
+      "wiring fault."
+    ]
+  },
+  {
+    "title": "P0420 \u2014 Catalyst System Efficiency Below Threshold (Bank 1)",
+    "code": "P0420",
+    "description": "The engine computer has detected catalyst-system performance below its calibrated threshold on Bank 1.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0420/",
+    "terms": [
+      "p0420",
+      "catalyst system efficiency below threshold (bank 1)",
+      "catalyst system efficiency below threshold",
+      "Exhaust leak",
+      "oxygen-sensor issue",
+      "engine misfire or fuel-control problem",
+      "contaminated or worn catalytic converter."
+    ]
+  },
+  {
+    "title": "P0430 \u2014 Catalyst System Efficiency Below Threshold (Bank 2)",
+    "code": "P0430",
+    "description": "The engine computer has detected catalyst-system performance below its calibrated threshold on Bank 2.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0430/",
+    "terms": [
+      "p0430",
+      "catalyst system efficiency below threshold (bank 2)",
+      "catalyst system efficiency below threshold",
+      "Exhaust leak",
+      "oxygen-sensor fault",
+      "misfire",
+      "fuel-control problem",
+      "degraded catalytic converter."
+    ]
+  },
+  {
+    "title": "P0300 \u2014 Random/Multiple Cylinder Misfire Detected",
+    "code": "P0300",
+    "description": "The engine computer has detected misfires occurring in multiple cylinders or in a pattern not isolated to one cylinder.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0300/",
+    "terms": [
+      "p0300",
+      "random/multiple cylinder misfire detected",
+      "random/multiple cylinder misfire detected",
+      "Worn spark plugs",
+      "ignition coils",
+      "fuel delivery issue",
+      "vacuum leak",
+      "injector problem",
+      "compression or timing issue."
+    ]
+  },
+  {
+    "title": "P0301 \u2014 Cylinder 1 Misfire Detected",
+    "code": "P0301",
+    "description": "The engine computer has detected a misfire associated with cylinder 1.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0301/",
+    "terms": [
+      "p0301",
+      "cylinder 1 misfire detected",
+      "cylinder 1 misfire detected",
+      "Spark plug",
+      "ignition coil",
+      "injector",
+      "wiring",
+      "intake leak near cylinder",
+      "compression or valve issue."
+    ]
+  },
+  {
+    "title": "P0302 \u2014 Cylinder 2 Misfire Detected",
+    "code": "P0302",
+    "description": "The engine computer has detected a misfire associated with cylinder 2.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0302/",
+    "terms": [
+      "p0302",
+      "cylinder 2 misfire detected",
+      "cylinder 2 misfire detected",
+      "Spark plug",
+      "ignition coil",
+      "injector",
+      "wiring",
+      "intake leak",
+      "compression or valve issue."
+    ]
+  },
+  {
+    "title": "P0171 \u2014 System Too Lean (Bank 1)",
+    "code": "P0171",
+    "description": "The engine computer has detected a lean air-fuel condition on Bank 1, meaning measured or inferred air is excessive relative to fuel.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0171/",
+    "terms": [
+      "p0171",
+      "system too lean (bank 1)",
+      "system too lean",
+      "Vacuum leak",
+      "intake duct leak",
+      "low fuel pressure",
+      "injector restriction",
+      "MAF sensor contamination or fault",
+      "exhaust leak ahead of sensor."
+    ]
+  },
+  {
+    "title": "P0174 \u2014 System Too Lean (Bank 2)",
+    "code": "P0174",
+    "description": "The engine computer has detected a lean air-fuel condition on Bank 2.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0174/",
+    "terms": [
+      "p0174",
+      "system too lean (bank 2)",
+      "system too lean",
+      "Vacuum or intake leak",
+      "fuel-pressure issue",
+      "MAF issue",
+      "injector restriction",
+      "exhaust leak."
+    ]
+  },
+  {
+    "title": "P0442 \u2014 Evaporative Emission System Leak Detected (Small Leak)",
+    "code": "P0442",
+    "description": "The EVAP system has detected a small leak in the sealed fuel-vapor control system.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0442/",
+    "terms": [
+      "p0442",
+      "evaporative emission system leak detected (small leak)",
+      "evaporative emission system leak detected",
+      "Loose or damaged fuel cap where fitted",
+      "cracked vapor hose",
+      "purge or vent valve",
+      "leak at canister or seal."
+    ]
+  },
+  {
+    "title": "P0455 \u2014 Evaporative Emission System Leak Detected (Large Leak)",
+    "code": "P0455",
+    "description": "The EVAP monitor has detected a large leak or inability to seal the fuel-vapor system.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0455/",
+    "terms": [
+      "p0455",
+      "evaporative emission system leak detected (large leak)",
+      "evaporative emission system leak detected",
+      "Missing or loose fuel cap where fitted",
+      "disconnected hose",
+      "damaged filler neck",
+      "vent or purge valve fault",
+      "cracked canister."
+    ]
+  },
+  {
+    "title": "P0128 \u2014 Coolant Thermostat (Coolant Temperature Below Thermostat Regulating Temperature)",
+    "code": "P0128",
+    "description": "The engine is taking longer than expected to reach or maintain its calibrated operating temperature.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0128/",
+    "terms": [
+      "p0128",
+      "coolant thermostat (coolant temperature below thermostat regulating temperature)",
+      "coolant thermostat",
+      "Thermostat stuck open",
+      "coolant-temperature sensor or wiring fault",
+      "low coolant",
+      "cooling-system issue."
+    ]
+  },
+  {
+    "title": "P0401 \u2014 Exhaust Gas Recirculation (EGR) Flow Insufficient Detected",
+    "code": "P0401",
+    "description": "The engine computer has detected less EGR flow than expected under test conditions.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0401/",
+    "terms": [
+      "p0401",
+      "exhaust gas recirculation (egr) flow insufficient detected",
+      "exhaust gas recirculation",
+      "Carbon-restricted EGR passages",
+      "faulty EGR valve",
+      "control solenoid",
+      "vacuum or wiring issue",
+      "differential-pressure sensor fault."
+    ]
+  },
+  {
+    "title": "P0101 \u2014 Mass or Volume Air Flow Circuit Range/Performance",
+    "code": "P0101",
+    "description": "The measured airflow signal is outside the expected range compared with other engine operating data.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0101/",
+    "terms": [
+      "p0101",
+      "mass or volume air flow circuit range/performance",
+      "mass or volume air flow circuit range/performance",
+      "Intake leak",
+      "dirty or faulty MAF sensor",
+      "blocked air filter",
+      "damaged wiring",
+      "incorrect sensor installation."
+    ]
+  },
+  {
+    "title": "P0135 \u2014 Oxygen Sensor Heater Circuit Malfunction (Bank 1, Sensor 1)",
+    "code": "P0135",
+    "description": "The engine computer has detected an electrical fault in the heater circuit for the upstream oxygen sensor on Bank 1.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0135/",
+    "terms": [
+      "p0135",
+      "oxygen sensor heater circuit malfunction (bank 1, sensor 1)",
+      "oxygen sensor heater circuit malfunction",
+      "Failed sensor heater",
+      "blown fuse",
+      "damaged wiring or connector",
+      "poor ground",
+      "control-circuit fault."
+    ]
+  },
+  {
+    "title": "P0500 \u2014 Vehicle Speed Sensor Malfunction",
+    "code": "P0500",
+    "description": "The control module has detected missing or implausible vehicle-speed information.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0500/",
+    "terms": [
+      "p0500",
+      "vehicle speed sensor malfunction",
+      "vehicle speed sensor malfunction",
+      "Wheel or transmission speed sensor",
+      "damaged wiring",
+      "tone ring",
+      "connector corrosion",
+      "module or network issue."
+    ]
+  },
+  {
+    "title": "P0700 \u2014 Transmission Control System Malfunction (MIL Request)",
+    "code": "P0700",
+    "description": "The engine computer has received a request from the transmission control system to illuminate the malfunction indicator. P0700 alone does not identify the underlying transmission fault.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0700/",
+    "terms": [
+      "p0700",
+      "transmission control system malfunction (mil request)",
+      "transmission control system malfunction",
+      "Transmission-control fault",
+      "solenoid",
+      "sensor",
+      "wiring",
+      "fluid or internal mechanical issue."
+    ]
+  },
+  {
+    "title": "P0011 \u2014 A Camshaft Position Timing Over-Advanced or System Performance (Bank 1)",
+    "code": "P0011",
+    "description": "The engine computer has detected camshaft timing outside the expected range on Bank 1.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0011/",
+    "terms": [
+      "p0011",
+      "a camshaft position timing over-advanced or system performance (bank 1)",
+      "a camshaft position timing over-advanced or system performance",
+      "Low or incorrect engine oil",
+      "oil-flow restriction",
+      "variable valve timing solenoid",
+      "timing-chain wear",
+      "cam or crank sensor issue."
+    ]
+  },
+  {
+    "title": "P0113 \u2014 Intake Air Temperature Sensor 1 Circuit High Input",
+    "code": "P0113",
+    "description": "The engine computer sees an intake-air temperature signal voltage higher than expected, often interpreted as an extremely cold reading or open circuit.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0113/",
+    "terms": [
+      "p0113",
+      "intake air temperature sensor 1 circuit high input",
+      "intake air temperature sensor 1 circuit high input",
+      "Unplugged sensor",
+      "open or damaged wiring",
+      "poor connector contact",
+      "failed integrated MAF/IAT sensor."
+    ]
+  },
+  {
+    "title": "P0201 \u2014 Injector Circuit/Open (Cylinder 1)",
+    "code": "P0201",
+    "description": "The engine computer has detected an electrical circuit problem involving the fuel injector for cylinder 1.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0201/",
+    "terms": [
+      "p0201",
+      "injector circuit/open (cylinder 1)",
+      "injector circuit/open",
+      "Injector coil fault",
+      "connector or wiring damage",
+      "fuse or driver circuit issue",
+      "rarely control-module fault."
+    ]
+  },
+  {
+    "title": "P0325 \u2014 Knock Sensor 1 Circuit Malfunction (Bank 1 or Single Sensor)",
+    "code": "P0325",
+    "description": "The engine computer has detected an electrical or signal fault in the knock-sensor circuit.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0325/",
+    "terms": [
+      "p0325",
+      "knock sensor 1 circuit malfunction (bank 1 or single sensor)",
+      "knock sensor 1 circuit malfunction",
+      "Failed knock sensor",
+      "damaged wiring",
+      "poor connector",
+      "incorrect installation or torque",
+      "harness issue."
+    ]
+  },
+  {
+    "title": "P0351 \u2014 Ignition Coil A Primary/Secondary Circuit Malfunction",
+    "code": "P0351",
+    "description": "The engine computer has detected an electrical fault in the primary or secondary circuit for ignition coil A, commonly associated with cylinder 1 on many engines.",
+    "category": "OBD-II Code",
+    "url": "/obd-codes/p0351/",
+    "terms": [
+      "p0351",
+      "ignition coil a primary/secondary circuit malfunction",
+      "ignition coil a primary/secondary circuit malfunction",
+      "Failed coil",
+      "damaged wiring",
+      "poor connector",
+      "power-supply issue",
+      "control-module driver fault."
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import lights from '../../data/warning-lights.json';
+---
+<MainLayout title="Dashboard Warning Lights Encyclopedia | AutoWarning Guide" description="Browse dashboard warning light meanings, severity, possible causes, and recommended actions.">
+<main class="container"><section class="article-hero"><div class="breadcrumbs"><a href="/">Home</a> / Warning Lights</div><div class="eyebrow">Reference library</div><h1 class="article-title">Dashboard Warning Lights</h1><p class="article-lead">Identify dashboard symbols and understand what they may mean, how urgent they are, and what to do next.</p></section><div class="grid">{lights.map(x=><a class="card" href={`/warning-lights/${x.slug}/`}><div class="card-icon">⚠</div><h3>{x.title}</h3><p>{x.meaning.slice(0,115)}…</p><div style="margin-top:12px"><span class={`severity ${x.severity}`}>{x.severity} priority</span></div></a>)}</div></main></MainLayout>

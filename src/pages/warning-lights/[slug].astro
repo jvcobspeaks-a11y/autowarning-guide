@@ -1,0 +1,22 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import lights from '../../data/warning-lights.json';
+import codes from '../../data/obd-codes.json';
+export function getStaticPaths(){return lights.map(item=>({params:{slug:item.slug},props:{item}}));}
+const {item}=Astro.props;
+const knownCodes=new Set(codes.map(x=>x.code));
+const relatedCodes=item.related.filter(x=>knownCodes.has(x));
+const otherRelatedCodes=item.related.filter(x=>!knownCodes.has(x));
+---
+<MainLayout title={`${item.title}: Meaning, Causes & What to Do | AutoWarning Guide`} description={`${item.title}: understand what it means, possible causes, severity, and recommended next steps.`}>
+<main class="container"><section class="article-hero"><div class="breadcrumbs"><a href="/">Home</a> / <a href="/warning-lights/">Warning Lights</a> / {item.title}</div><div class="symbol">⚠</div><div class="eyebrow">Dashboard warning light · {item.category}</div><h1 class="article-title">{item.title}</h1><p class="article-lead">{item.meaning}</p><p><span class={`severity ${item.severity}`}>{item.severity} priority</span></p></section>
+<div class="article-layout"><div class="article-body">
+<div class="alert"><strong>What should you do?</strong><p style="margin:6px 0 0;color:#f2d7d7">{item.action}</p></div>
+<div class="content-card"><h2>What does this warning mean?</h2><p>{item.meaning}</p></div>
+<div class="content-card"><h2>Common causes</h2><ul>{item.causes.map(x=><li>{x}</li>)}</ul></div>
+<div class="content-card"><h2>What to do next</h2><p>{item.action}</p></div>
+<div class="content-card"><h2>Related diagnostic codes</h2>{relatedCodes.length || otherRelatedCodes.length ? <ul>{relatedCodes.map(c=><li><a href={`/obd-codes/${c.toLowerCase()}/`} style="color:var(--blue)">{c}</a></li>)}{otherRelatedCodes.map(c=><li>{c} (not yet in this starter index)</li>)}</ul> : <p>There is no single universal OBD-II code for this warning. A vehicle-specific scan may be needed.</p>}</div>
+<div class="content-card"><h2>Important considerations</h2><p>{item.note}</p></div>
+<div class="content-card"><h2>When to seek professional help</h2><p>If the warning persists, returns after a reset, or appears with unusual noises, smoke, leaks, overheating, changed braking or steering, or reduced power, arrange qualified diagnosis. Follow your owner's manual for vehicle-specific instructions.</p></div>
+<p class="notice">General educational information only. Warning behavior and recommended actions vary by make, model, year, engine, and instrument-cluster design. Verify with the owner's manual and qualified service information.</p>
+</div><aside class="sidebar"><div class="panel"><strong>In this guide</strong><a href="#top">Meaning</a><a href="#top">Common causes</a><a href="#top">What to do</a><a href="/warning-lights/">All warning lights</a><a href="/obd-codes/">OBD-II codes</a></div></aside></div></main></MainLayout>
