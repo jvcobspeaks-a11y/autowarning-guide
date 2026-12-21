@@ -6,5 +6,5 @@
   "searchable_entries": 40,
   "framework": "Astro",
   "hosting": "Cloudflare Pages",
-  "release_notes": "Added 20 original locally hosted SVG dashboard warning-light illustrations for directory cards and detail pages."
+  "warning_light_images": "686x391 PNG, public/icons/<slug>.png"
 }

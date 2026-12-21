@@ -1,0 +1,5 @@
+---
+// Dashboard warning light image: 686 x 391 transparent PNG at /public/icons/<slug>.png
+const { slug, title } = Astro.props;
+---
+<img class="wl-icon" src={`/icons/${slug}.png`} alt={`${title} dashboard symbol`} width="686" height="391" loading="lazy" decoding="async" />

@@ -46,7 +46,7 @@ Alternatively, build locally and deploy the `dist/` folder using Cloudflare Page
 - Verify each article against current manufacturer service information and authoritative references.
 - Add citations/source links to individual articles before treating them as fully researched editorial content.
 - Review severity and safety wording for vehicle-specific differences.
-- Add original or properly licensed warning-symbol illustrations.
+- Warning-light images are 686 x 391 transparent PNGs in `public/icons/<slug>.png` (one per entry in `warning-lights.json`), shown on the homepage, the warning-lights directory and each warning-light article via `src/components/WarningIcon.astro`. Editable SVG masters live in `design-source/icons-svg/` (not deployed). Colors follow the usual red = serious / amber = caution convention but vary by vehicle.
 - Test search, mobile layouts, navigation, and every generated URL.
 
 ## Content editing
@@ -58,17 +58,3 @@ When adding or editing an entry, update the search index as well. Article pages 
 
 ## Important
 This is an educational starter reference, not a professional diagnostic service. A trouble code identifies a detected condition, not necessarily a failed component. Always follow the vehicle owner's manual and use qualified diagnosis for safety-critical issues.
-
-
-## Version 1.1.0 — Dashboard illustrations
-
-- Added 20 original SVG dashboard warning-light illustrations in `public/images/warning-lights/`.
-- Warning-light directory cards and individual detail pages now use the matching local SVG.
-- No external image service or runtime image dependency is required.
-- Illustrations include descriptive alt text and responsive sizing.
-
-To publish this update, replace the files in your existing GitHub repository with this project version and push the changes. Cloudflare Pages will rebuild automatically.
-
-
-### Dashboard symbol illustrations
-The warning-light directory uses simple, generic dashboard-style SVG reference symbols (rather than decorative cards or stock photos). These are educational approximations: manufacturers may use different shapes, colors, and behaviors. Readers should verify the exact indicator in their vehicle owner manual.
